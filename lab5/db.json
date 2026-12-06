@@ -1,0 +1,56 @@
+{
+    "/login": {
+        "post": {}
+    },
+    "/register": {
+        "post": {}
+    },
+    "/chords": {
+        "get": {
+            "data": [
+                {
+                    "name": "Am",
+                    "notes": "Ля · до · ми",
+                    "strings": 5,
+                    "type": "Минорный",
+                    "fingering": "x02210"
+                },
+                {
+                    "name": "C",
+                    "notes": "До · ми · соль",
+                    "strings": 5,
+                    "type": "Мажорный",
+                    "fingering": "x32010"
+                },
+                {
+                    "name": "Dm",
+                    "notes": "Ре · фа · ля",
+                    "strings": 4,
+                    "type": "Минорный",
+                    "fingering": "xx0231"
+                },
+                {
+                    "name": "Em",
+                    "notes": "Ми · соль · си",
+                    "strings": 6,
+                    "type": "Минорный",
+                    "fingering": "022000"
+                },
+                {
+                    "name": "E",
+                    "notes": "Ми · соль-диез · си",
+                    "strings": 6,
+                    "type": "Мажорный",
+                    "fingering": "022100"
+                },
+                {
+                    "name": "G",
+                    "notes": "Соль · си · ре",
+                    "strings": 6,
+                    "type": "Мажорный",
+                    "fingering": "320003"
+                }
+            ]
+        }
+    }
+}
