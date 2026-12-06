@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="form-action 'none'">
+    <title>Вход и регистрация — Гитарные аккорды</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="auth.js" defer></script>
+</head>
+<body class="page">
+    <header class="site-header page__container">
+        <a class="site-header__title" href="index.html">Гитарные аккорды</a>
+        <nav class="site-nav" aria-label="Основная навигация">
+            <a class="site-nav__link" href="index.html">Главная</a>
+            <a class="site-nav__link" href="chords.html">Аккорды</a>
+            <a class="site-nav__link" href="rhythm.html">Ритм</a>
+            <a class="site-nav__link" href="practice.html">Практика</a>
+            <a class="site-nav__link" href="auth.html" aria-current="page">Вход / Регистрация</a>
+        </nav>
+    </header>
+    <main class="page__container">
+        <h1>Вход и регистрация</h1>
+        <p>Используйте учебный логин и пароль для проверки формы.</p>
+        <form class="auth-form" id="auth-form" novalidate>
+            <fieldset class="auth-form__mode">
+                <legend>Выберите действие</legend>
+                <div class="auth-form__switch">
+                    <label class="auth-form__option"><input class="auth-form__radio" type="radio" name="mode" value="login" checked>Вход</label>
+                    <label class="auth-form__option"><input class="auth-form__radio" type="radio" name="mode" value="register">Регистрация</label>
+                </div>
+            </fieldset>
+            <div class="auth-form__field">
+                <label for="auth-login">Логин</label>
+                <input class="auth-form__control" id="auth-login" type="text" name="login" autocomplete="username"
+                    pattern=".*\S.*" aria-describedby="auth-login-error" required>
+                <span class="auth-form__error" id="auth-login-error" aria-live="polite"></span>
+            </div>
+            <div class="auth-form__field">
+                <label for="auth-password">Пароль</label>
+                <input class="auth-form__control" id="auth-password" type="password" name="password"
+                    autocomplete="current-password" aria-describedby="auth-password-error" required>
+                <span class="auth-form__error" id="auth-password-error" aria-live="polite"></span>
+            </div>
+            <fieldset class="auth-form__extra" hidden disabled>
+                <legend>Данные для регистрации</legend>
+                <div class="auth-form__field auth-form__field--extra">
+                    <label for="auth-confirm-password">Повторите пароль</label>
+                    <input class="auth-form__control" id="auth-confirm-password" type="password" name="confirmPassword"
+                        autocomplete="new-password" aria-describedby="auth-confirm-password-error" required>
+                    <span class="auth-form__error" id="auth-confirm-password-error" aria-live="polite"></span>
+                </div>
+                <div class="auth-form__field auth-form__field--extra">
+                    <label for="auth-email">Электронная почта</label>
+                    <input class="auth-form__control" id="auth-email" type="email" name="email" autocomplete="email"
+                        pattern="[^@]+@[^@]+\.[^@.]+" aria-describedby="auth-email-error" required>
+                    <span class="auth-form__error" id="auth-email-error" aria-live="polite"></span>
+                </div>
+                <div class="auth-form__field auth-form__field--extra">
+                    <label for="auth-level">Уровень игры на гитаре</label>
+                    <select class="auth-form__control" id="auth-level" name="level" aria-describedby="auth-level-error" required>
+                        <option value="">Выберите уровень</option>
+                        <option>Начинающий</option>
+                        <option>Средний</option>
+                        <option>Опытный</option>
+                    </select>
+                    <span class="auth-form__error" id="auth-level-error" aria-live="polite"></span>
+                </div>
+                <div class="auth-form__field">
+                    <label><input id="auth-consent" type="checkbox" name="consent" aria-describedby="auth-consent-error" required> Даю согласие на обработку данных</label>
+                    <span class="auth-form__error" id="auth-consent-error" aria-live="polite"></span>
+                </div>
+            </fieldset>
+            <button class="auth-form__submit" type="submit">Войти</button>
+            <output class="auth-form__status"></output>
+        </form>
+    </main>
+    <footer class="site-footer page__container"><p class="site-footer__text">Гитарные аккорды — лабораторная работа №5</p><p class="site-footer__text">Колоколов Александр · 6402 · 2026</p></footer>
+</body>
+</html>
